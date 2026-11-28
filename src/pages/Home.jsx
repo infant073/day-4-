@@ -1,19 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  CheckCircle2, 
-  ArrowRight, 
-  Database, 
-  Code2, 
+import {
+  CheckCircle2,
+  ArrowRight,
+  Database,
+  Code2,
   Sparkles,
   BookOpen
 } from 'lucide-react';
 
-/**
- * Home Component:
- * Dashboard home page with welcome message, feature overview cards,
- * and quick routing jump to Tasks.
- */
+
 export default function Home() {
   return (
     <div className="space-y-8">
@@ -28,9 +24,9 @@ export default function Home() {
             Manage your daily tasks with confidence and clarity.
           </h1>
           <p className="text-indigo-100 text-base leading-relaxed mb-6">
-            This workspace demonstrates modern React concepts including nested routing with 
-            <code className="mx-1 px-1.5 py-0.5 rounded bg-white/20 font-mono text-xs text-white">react-router-dom</code>, 
-            asynchronous API fetching via <code className="mx-1 px-1.5 py-0.5 rounded bg-white/20 font-mono text-xs text-white">JSONPlaceholder</code>, 
+            This workspace demonstrates modern React concepts including nested routing with
+            <code className="mx-1 px-1.5 py-0.5 rounded bg-white/20 font-mono text-xs text-white">react-router-dom</code>,
+            asynchronous API fetching via <code className="mx-1 px-1.5 py-0.5 rounded bg-white/20 font-mono text-xs text-white">JSONPlaceholder</code>,
             and dynamic state management.
           </p>
           <div className="flex flex-wrap gap-3">
@@ -93,14 +89,14 @@ export default function Home() {
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
             <p className="font-semibold text-slate-800 mb-1">1. &lt;Outlet /&gt; from React Router</p>
             <p>
-              Acts as a placeholder inside <code className="text-indigo-600 font-mono text-xs">Layout.jsx</code>. 
+              Acts as a placeholder inside <code className="text-indigo-600 font-mono text-xs">Layout.jsx</code>.
               When you click on &quot;Home&quot; or &quot;Tasks&quot;, React Router swaps in the correct page component right inside the outlet without reloading the page.
             </p>
           </div>
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-100">
             <p className="font-semibold text-slate-800 mb-1">2. NavLink with `end` prop</p>
             <p>
-              <code className="text-indigo-600 font-mono text-xs">NavLink</code> provides an <code className="text-indigo-600 font-mono text-xs">isActive</code> boolean. 
+              <code className="text-indigo-600 font-mono text-xs">NavLink</code> provides an <code className="text-indigo-600 font-mono text-xs">isActive</code> boolean.
               Adding <code className="text-indigo-600 font-mono text-xs">end</code> to the Home link ensures it only highlights when you are strictly on the home path (<code className="text-indigo-600 font-mono text-xs">/</code>).
             </p>
           </div>

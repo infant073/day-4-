@@ -1,20 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  CheckCircle, 
-  Clock, 
-  Search, 
-  RefreshCw, 
+import {
+  CheckCircle,
+  Clock,
+  Search,
+  RefreshCw,
   AlertCircle
 } from 'lucide-react';
 
-/**
- * Tasks Page Component:
- * - Fetches tasks from https://jsonplaceholder.typicode.com/todos
- * - Uses useState for data, loading, and error states
- * - Uses useEffect with async/await for API integration
- * - Displays tasks in a clear, accessible table with ID, Task Title, and Status
- * - Includes beginner-friendly filter (All / Completed / Pending) and search
- */
+
 export default function Tasks() {
   // 1. State declarations
   const [tasks, setTasks] = useState([]);
@@ -151,31 +144,28 @@ export default function Tasks() {
         <div className="flex items-center space-x-1 p-1 bg-slate-100 rounded-xl w-full md:w-auto">
           <button
             onClick={() => setStatusFilter('all')}
-            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${
-              statusFilter === 'all'
+            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${statusFilter === 'all'
                 ? 'bg-white text-slate-800 shadow-sm font-semibold'
                 : 'text-slate-600 hover:text-slate-900'
-            }`}
+              }`}
           >
             All ({tasks.length})
           </button>
           <button
             onClick={() => setStatusFilter('completed')}
-            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${
-              statusFilter === 'completed'
+            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${statusFilter === 'completed'
                 ? 'bg-emerald-600 text-white shadow-sm font-semibold'
                 : 'text-slate-600 hover:text-slate-900'
-            }`}
+              }`}
           >
             Completed ({completedCount})
           </button>
           <button
             onClick={() => setStatusFilter('pending')}
-            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${
-              statusFilter === 'pending'
+            className={`flex-1 md:flex-none px-3.5 py-1.5 rounded-lg text-xs font-medium transition-all ${statusFilter === 'pending'
                 ? 'bg-amber-500 text-white shadow-sm font-semibold'
                 : 'text-slate-600 hover:text-slate-900'
-            }`}
+              }`}
           >
             Pending ({pendingCount})
           </button>
@@ -230,8 +220,8 @@ export default function Tasks() {
               </thead>
               <tbody className="divide-y divide-slate-100 text-sm">
                 {filteredTasks.map((task) => (
-                  <tr 
-                    key={task.id} 
+                  <tr
+                    key={task.id}
                     className="hover:bg-slate-50/70 transition-colors"
                   >
                     {/* Column 1: ID */}
